@@ -1,0 +1,10 @@
+# Python scripts (generator tools - not needed in repo)
+generate_wc2026.py
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
